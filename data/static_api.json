@@ -1,0 +1,1186 @@
+{
+  "experiments": [
+    {
+      "id": "exp_c78f24a9b0ef",
+      "name": "StrawberryGuard \u2014 Integrated Smart Packaging System for Postharvest Strawberry Preservation",
+      "description": "Sharkia STEM School | Grade 11 | Semester 1 | Group 22208 (2026/2027) \u2014 144-hour postharvest strawberry preservation trial.",
+      "status": "Active",
+      "created_at": "2026-12-08T18:49:07+00:00",
+      "updated_at": "2026-12-08T18:49:07+00:00",
+      "objective": "Compare postharvest strawberry mass loss, internal/external temperature & RH, and fungal spoilage delay between Control and StrawberryGuard Prototype.",
+      "hypothesis": "Integrating passive preservation (Fe/NaCl O2 absorber, activated charcoal, gelatin/starch hydrogel) with Arduino DHT22 monitoring reduces mass loss and delays visible spoilage.",
+      "start_date": "2026-12-08",
+      "expected_end_date": "2026-12-08",
+      "food_type": "Fresh Strawberries",
+      "packaging_type": "Control: Ordinary container (120.0 g) | Prototype: 1.7 L PP5 + prepared components (660.0 g)",
+      "conditions": "Ambient 21.5-23.7 C (avg 22.63 C), 66.8-71.2% RH (avg 69.07% RH); Prototype avg 22.63 C, 90.11% RH; Arduino Nano + DHT22 (9600 baud).",
+      "temp_target_c": null,
+      "hum_target_pct": null,
+      "interval_hours": 24.0,
+      "notes": "Recorded via Arduino Nano + DHT22 & Digital Scale (Group 22208).",
+      "protocol_notes": "7 checkpoints: 0, 24, 48, 72, 96, 120, 144 hours. Initial strawberry mass = 100.0 g in both groups.",
+      "experiment_type": "Real Experiment",
+      "data_status": "Actual",
+      "control_initial_fruit_g": 100.0,
+      "control_packaging_mass_g": 120.0,
+      "prototype_initial_fruit_g": 100.0,
+      "prototype_packaging_mass_g": 660.0,
+      "sample_count": 2,
+      "prototype_count": 1,
+      "control_count": 1,
+      "session_count": 14,
+      "saved_count": 14,
+      "last_measured_at": "2026-12-08T18:49:07+00:00"
+    }
+  ],
+  "dashboard": {
+    "experiments": 1,
+    "samples_total": 2,
+    "prototype_samples": 1,
+    "control_samples": 1,
+    "sessions_total": 14,
+    "sessions_saved": 14,
+    "sessions_draft": 0,
+    "last_measurement": "2026-12-08T18:49:07+00:00",
+    "latest_sensor": {
+      "session_id": "ses_5fb2e90075f2",
+      "reading_count": 1,
+      "temp_avg": 22.4,
+      "temp_min": 22.4,
+      "temp_max": 22.4,
+      "hum_avg": 68.3,
+      "hum_min": 68.3,
+      "hum_max": 68.3,
+      "computed_at": "2026-12-08T18:49:07+00:00",
+      "temp_std": 0.0,
+      "hum_std": 0.0,
+      "is_manual": 0,
+      "measured_at": "2026-12-08T18:49:07+00:00",
+      "experiment_name": "StrawberryGuard \u2014 Integrated Smart Packaging System for Postharvest Strawberry Preservation",
+      "sample_label": "Control-01",
+      "experimental_group": "Control"
+    },
+    "latest_pvi": null,
+    "latest_food_quality": {
+      "id": "fqm_e8d03268dd23",
+      "session_id": "ses_5fb2e90075f2",
+      "metric": "Strawberry Mass Loss",
+      "value": 0.0,
+      "text_value": "Initial: 100.0g, Current: 100.0g, Loss: 0.0g (0.0%)",
+      "unit": "%",
+      "recorded_at": "2026-12-08T18:49:07+00:00",
+      "method": "Digital scale (fruit only)",
+      "instrument": "Digital Scale",
+      "calibration_status": "Verified",
+      "is_package_mass": 0,
+      "image_path": "",
+      "r": null,
+      "g": null,
+      "b": null,
+      "h": null,
+      "s": null,
+      "v": null,
+      "notes": "Fresh, firm, bright red",
+      "initial_mass_g": 100.0,
+      "current_mass_g": 100.0,
+      "mass_loss_g": 0.0,
+      "mass_loss_pct": 0.0,
+      "timepoint_hours": 0.0,
+      "measured_at": "2026-12-08T18:49:07+00:00",
+      "sample_label": "Control-01"
+    },
+    "upcoming_sessions": [
+      {
+        "experiment_id": "exp_c78f24a9b0ef",
+        "experiment_name": "StrawberryGuard \u2014 Integrated Smart Packaging System for Postharvest Strawberry Preservation",
+        "interval_hours": 24.0,
+        "last_measured_at": "2026-12-08T18:49:07+00:00",
+        "hours_since_last": 99.4,
+        "hours_until_next": -75.4,
+        "overdue": true
+      }
+    ],
+    "overdue_count": 1,
+    "recent_sessions": [
+      {
+        "id": "ses_7c1e15d3ae0f",
+        "experiment_id": "exp_c78f24a9b0ef",
+        "sample_id": "smp_2d7b57335cab",
+        "session_number": 7,
+        "scheduled_hours": 144.0,
+        "measured_at": "2026-12-08T18:49:07+00:00",
+        "status": "Saved",
+        "arduino_info": "Arduino Nano + DHT22 (9600 baud)",
+        "notes": "End of trial (ML = 6.50%, MR = 93.50%)",
+        "created_at": "2026-12-08T18:49:07+00:00",
+        "updated_at": "2026-12-08T18:49:07+00:00",
+        "saved_at": "2026-12-08T18:49:07+00:00",
+        "operator_name": "Group 22208",
+        "elapsed_hours": 144.0,
+        "validation_status": "Validated",
+        "arduino_port": "USB Serial",
+        "arduino_baud": 9600,
+        "is_manual_sensor": 0,
+        "experiment_name": "StrawberryGuard \u2014 Integrated Smart Packaging System for Postharvest Strawberry Preservation",
+        "exp_interval_hours": 24.0,
+        "sample_label": "Control-01",
+        "experimental_group": "Control",
+        "custom_group": "",
+        "initial_mass_g": 100.0,
+        "reading_count": 1,
+        "temp_avg": 23.3,
+        "temp_min": 23.3,
+        "temp_max": 23.3,
+        "temp_std": 0.0,
+        "hum_avg": 70.1,
+        "hum_min": 70.1,
+        "hum_max": 70.1,
+        "hum_std": 0.0,
+        "pvi_r": null,
+        "pvi_g": null,
+        "pvi_b": null,
+        "pvi_h": null,
+        "pvi_category": null,
+        "fq_count": 1
+      },
+      {
+        "id": "ses_38426d6d488b",
+        "experiment_id": "exp_c78f24a9b0ef",
+        "sample_id": "smp_b67436c87eba",
+        "session_number": 7,
+        "scheduled_hours": 144.0,
+        "measured_at": "2026-12-08T18:49:07+00:00",
+        "status": "Saved",
+        "arduino_info": "Arduino Nano + DHT22 (9600 baud)",
+        "notes": "End of trial (ML = 3.80%, MR = 96.20%)",
+        "created_at": "2026-12-08T18:49:07+00:00",
+        "updated_at": "2026-12-08T18:49:07+00:00",
+        "saved_at": "2026-12-08T18:49:07+00:00",
+        "operator_name": "Group 22208",
+        "elapsed_hours": 144.0,
+        "validation_status": "Validated",
+        "arduino_port": "USB Serial",
+        "arduino_baud": 9600,
+        "is_manual_sensor": 0,
+        "experiment_name": "StrawberryGuard \u2014 Integrated Smart Packaging System for Postharvest Strawberry Preservation",
+        "exp_interval_hours": 24.0,
+        "sample_label": "Prototype-01",
+        "experimental_group": "Prototype",
+        "custom_group": "",
+        "initial_mass_g": 100.0,
+        "reading_count": 1,
+        "temp_avg": 23.1,
+        "temp_min": 23.1,
+        "temp_max": 23.1,
+        "temp_std": 0.0,
+        "hum_avg": 97.0,
+        "hum_min": 97.0,
+        "hum_max": 97.0,
+        "hum_std": 0.0,
+        "pvi_r": null,
+        "pvi_g": null,
+        "pvi_b": null,
+        "pvi_h": null,
+        "pvi_category": null,
+        "fq_count": 1
+      },
+      {
+        "id": "ses_0f94f46e6d61",
+        "experiment_id": "exp_c78f24a9b0ef",
+        "sample_id": "smp_2d7b57335cab",
+        "session_number": 6,
+        "scheduled_hours": 120.0,
+        "measured_at": "2026-12-08T18:49:07+00:00",
+        "status": "Saved",
+        "arduino_info": "Arduino Nano + DHT22 (9600 baud)",
+        "notes": "Advanced spoilage",
+        "created_at": "2026-12-08T18:49:07+00:00",
+        "updated_at": "2026-12-08T18:49:07+00:00",
+        "saved_at": "2026-12-08T18:49:07+00:00",
+        "operator_name": "Group 22208",
+        "elapsed_hours": 120.0,
+        "validation_status": "Validated",
+        "arduino_port": "USB Serial",
+        "arduino_baud": 9600,
+        "is_manual_sensor": 0,
+        "experiment_name": "StrawberryGuard \u2014 Integrated Smart Packaging System for Postharvest Strawberry Preservation",
+        "exp_interval_hours": 24.0,
+        "sample_label": "Control-01",
+        "experimental_group": "Control",
+        "custom_group": "",
+        "initial_mass_g": 100.0,
+        "reading_count": 1,
+        "temp_avg": 21.5,
+        "temp_min": 21.5,
+        "temp_max": 21.5,
+        "temp_std": 0.0,
+        "hum_avg": 66.8,
+        "hum_min": 66.8,
+        "hum_max": 66.8,
+        "hum_std": 0.0,
+        "pvi_r": null,
+        "pvi_g": null,
+        "pvi_b": null,
+        "pvi_h": null,
+        "pvi_category": null,
+        "fq_count": 1
+      },
+      {
+        "id": "ses_22a5538b9b16",
+        "experiment_id": "exp_c78f24a9b0ef",
+        "sample_id": "smp_b67436c87eba",
+        "session_number": 6,
+        "scheduled_hours": 120.0,
+        "measured_at": "2026-12-08T18:49:07+00:00",
+        "status": "Saved",
+        "arduino_info": "Arduino Nano + DHT22 (9600 baud)",
+        "notes": "First visible mold observed (72 h / +150% delay)",
+        "created_at": "2026-12-08T18:49:07+00:00",
+        "updated_at": "2026-12-08T18:49:07+00:00",
+        "saved_at": "2026-12-08T18:49:07+00:00",
+        "operator_name": "Group 22208",
+        "elapsed_hours": 120.0,
+        "validation_status": "Validated",
+        "arduino_port": "USB Serial",
+        "arduino_baud": 9600,
+        "is_manual_sensor": 0,
+        "experiment_name": "StrawberryGuard \u2014 Integrated Smart Packaging System for Postharvest Strawberry Preservation",
+        "exp_interval_hours": 24.0,
+        "sample_label": "Prototype-01",
+        "experimental_group": "Prototype",
+        "custom_group": "",
+        "initial_mass_g": 100.0,
+        "reading_count": 1,
+        "temp_avg": 21.8,
+        "temp_min": 21.8,
+        "temp_max": 21.8,
+        "temp_std": 0.0,
+        "hum_avg": 95.5,
+        "hum_min": 95.5,
+        "hum_max": 95.5,
+        "hum_std": 0.0,
+        "pvi_r": null,
+        "pvi_g": null,
+        "pvi_b": null,
+        "pvi_h": null,
+        "pvi_category": null,
+        "fq_count": 1
+      },
+      {
+        "id": "ses_68ec004914f6",
+        "experiment_id": "exp_c78f24a9b0ef",
+        "sample_id": "smp_2d7b57335cab",
+        "session_number": 5,
+        "scheduled_hours": 96.0,
+        "measured_at": "2026-12-08T18:49:07+00:00",
+        "status": "Saved",
+        "arduino_info": "Arduino Nano + DHT22 (9600 baud)",
+        "notes": "Severe fungal growth",
+        "created_at": "2026-12-08T18:49:07+00:00",
+        "updated_at": "2026-12-08T18:49:07+00:00",
+        "saved_at": "2026-12-08T18:49:07+00:00",
+        "operator_name": "Group 22208",
+        "elapsed_hours": 96.0,
+        "validation_status": "Validated",
+        "arduino_port": "USB Serial",
+        "arduino_baud": 9600,
+        "is_manual_sensor": 0,
+        "experiment_name": "StrawberryGuard \u2014 Integrated Smart Packaging System for Postharvest Strawberry Preservation",
+        "exp_interval_hours": 24.0,
+        "sample_label": "Control-01",
+        "experimental_group": "Control",
+        "custom_group": "",
+        "initial_mass_g": 100.0,
+        "reading_count": 1,
+        "temp_avg": 22.6,
+        "temp_min": 22.6,
+        "temp_max": 22.6,
+        "temp_std": 0.0,
+        "hum_avg": 69.1,
+        "hum_min": 69.1,
+        "hum_max": 69.1,
+        "hum_std": 0.0,
+        "pvi_r": null,
+        "pvi_g": null,
+        "pvi_b": null,
+        "pvi_h": null,
+        "pvi_category": null,
+        "fq_count": 1
+      },
+      {
+        "id": "ses_3a6eed258c85",
+        "experiment_id": "exp_c78f24a9b0ef",
+        "sample_id": "smp_b67436c87eba",
+        "session_number": 5,
+        "scheduled_hours": 96.0,
+        "measured_at": "2026-12-08T18:49:07+00:00",
+        "status": "Saved",
+        "arduino_info": "Arduino Nano + DHT22 (9600 baud)",
+        "notes": "Minor softening, no visible mold",
+        "created_at": "2026-12-08T18:49:07+00:00",
+        "updated_at": "2026-12-08T18:49:07+00:00",
+        "saved_at": "2026-12-08T18:49:07+00:00",
+        "operator_name": "Group 22208",
+        "elapsed_hours": 96.0,
+        "validation_status": "Validated",
+        "arduino_port": "USB Serial",
+        "arduino_baud": 9600,
+        "is_manual_sensor": 0,
+        "experiment_name": "StrawberryGuard \u2014 Integrated Smart Packaging System for Postharvest Strawberry Preservation",
+        "exp_interval_hours": 24.0,
+        "sample_label": "Prototype-01",
+        "experimental_group": "Prototype",
+        "custom_group": "",
+        "initial_mass_g": 100.0,
+        "reading_count": 1,
+        "temp_avg": 22.8,
+        "temp_min": 22.8,
+        "temp_max": 22.8,
+        "temp_std": 0.0,
+        "hum_avg": 96.0,
+        "hum_min": 96.0,
+        "hum_max": 96.0,
+        "hum_std": 0.0,
+        "pvi_r": null,
+        "pvi_g": null,
+        "pvi_b": null,
+        "pvi_h": null,
+        "pvi_category": null,
+        "fq_count": 1
+      },
+      {
+        "id": "ses_94b384a3d605",
+        "experiment_id": "exp_c78f24a9b0ef",
+        "sample_id": "smp_2d7b57335cab",
+        "session_number": 4,
+        "scheduled_hours": 72.0,
+        "measured_at": "2026-12-08T18:49:07+00:00",
+        "status": "Saved",
+        "arduino_info": "Arduino Nano + DHT22 (9600 baud)",
+        "notes": "Expanding mold & softening",
+        "created_at": "2026-12-08T18:49:07+00:00",
+        "updated_at": "2026-12-08T18:49:07+00:00",
+        "saved_at": "2026-12-08T18:49:07+00:00",
+        "operator_name": "Group 22208",
+        "elapsed_hours": 72.0,
+        "validation_status": "Validated",
+        "arduino_port": "USB Serial",
+        "arduino_baud": 9600,
+        "is_manual_sensor": 0,
+        "experiment_name": "StrawberryGuard \u2014 Integrated Smart Packaging System for Postharvest Strawberry Preservation",
+        "exp_interval_hours": 24.0,
+        "sample_label": "Control-01",
+        "experimental_group": "Control",
+        "custom_group": "",
+        "initial_mass_g": 100.0,
+        "reading_count": 1,
+        "temp_avg": 23.7,
+        "temp_min": 23.7,
+        "temp_max": 23.7,
+        "temp_std": 0.0,
+        "hum_avg": 71.2,
+        "hum_min": 71.2,
+        "hum_max": 71.2,
+        "hum_std": 0.0,
+        "pvi_r": null,
+        "pvi_g": null,
+        "pvi_b": null,
+        "pvi_h": null,
+        "pvi_category": null,
+        "fq_count": 1
+      },
+      {
+        "id": "ses_96d8836b3b0f",
+        "experiment_id": "exp_c78f24a9b0ef",
+        "sample_id": "smp_b67436c87eba",
+        "session_number": 4,
+        "scheduled_hours": 72.0,
+        "measured_at": "2026-12-08T18:49:07+00:00",
+        "status": "Saved",
+        "arduino_info": "Arduino Nano + DHT22 (9600 baud)",
+        "notes": "Good appearance, no visible mold",
+        "created_at": "2026-12-08T18:49:07+00:00",
+        "updated_at": "2026-12-08T18:49:07+00:00",
+        "saved_at": "2026-12-08T18:49:07+00:00",
+        "operator_name": "Group 22208",
+        "elapsed_hours": 72.0,
+        "validation_status": "Validated",
+        "arduino_port": "USB Serial",
+        "arduino_baud": 9600,
+        "is_manual_sensor": 0,
+        "experiment_name": "StrawberryGuard \u2014 Integrated Smart Packaging System for Postharvest Strawberry Preservation",
+        "exp_interval_hours": 24.0,
+        "sample_label": "Prototype-01",
+        "experimental_group": "Prototype",
+        "custom_group": "",
+        "initial_mass_g": 100.0,
+        "reading_count": 1,
+        "temp_avg": 23.4,
+        "temp_min": 23.4,
+        "temp_max": 23.4,
+        "temp_std": 0.0,
+        "hum_avg": 94.0,
+        "hum_min": 94.0,
+        "hum_max": 94.0,
+        "hum_std": 0.0,
+        "pvi_r": null,
+        "pvi_g": null,
+        "pvi_b": null,
+        "pvi_h": null,
+        "pvi_category": null,
+        "fq_count": 1
+      }
+    ],
+    "experiment_progress": [
+      {
+        "id": "exp_c78f24a9b0ef",
+        "name": "StrawberryGuard \u2014 Integrated Smart Packaging System for Postharvest Strawberry Preservation",
+        "description": "Sharkia STEM School | Grade 11 | Semester 1 | Group 22208 (2026/2027) \u2014 144-hour postharvest strawberry preservation trial.",
+        "status": "Active",
+        "created_at": "2026-12-08T18:49:07+00:00",
+        "updated_at": "2026-12-08T18:49:07+00:00",
+        "objective": "Compare postharvest strawberry mass loss, internal/external temperature & RH, and fungal spoilage delay between Control and StrawberryGuard Prototype.",
+        "hypothesis": "Integrating passive preservation (Fe/NaCl O2 absorber, activated charcoal, gelatin/starch hydrogel) with Arduino DHT22 monitoring reduces mass loss and delays visible spoilage.",
+        "start_date": "2026-12-08",
+        "expected_end_date": "2026-12-08",
+        "food_type": "Fresh Strawberries",
+        "packaging_type": "Control: Ordinary container (120.0 g) | Prototype: 1.7 L PP5 + prepared components (660.0 g)",
+        "conditions": "Ambient 21.5-23.7 C (avg 22.63 C), 66.8-71.2% RH (avg 69.07% RH); Prototype avg 22.63 C, 90.11% RH; Arduino Nano + DHT22 (9600 baud).",
+        "temp_target_c": null,
+        "hum_target_pct": null,
+        "interval_hours": 24.0,
+        "notes": "Recorded via Arduino Nano + DHT22 & Digital Scale (Group 22208).",
+        "protocol_notes": "7 checkpoints: 0, 24, 48, 72, 96, 120, 144 hours. Initial strawberry mass = 100.0 g in both groups.",
+        "experiment_type": "Real Experiment",
+        "data_status": "Actual",
+        "control_initial_fruit_g": 100.0,
+        "control_packaging_mass_g": 120.0,
+        "prototype_initial_fruit_g": 100.0,
+        "prototype_packaging_mass_g": 660.0,
+        "sample_count": 2,
+        "prototype_count": 1,
+        "control_count": 1,
+        "session_count": 14,
+        "saved_count": 14,
+        "last_measured_at": "2026-12-08T18:49:07+00:00"
+      }
+    ]
+  },
+  "analysis": {
+    "experiment": {
+      "id": "exp_c78f24a9b0ef",
+      "name": "StrawberryGuard \u2014 Integrated Smart Packaging System for Postharvest Strawberry Preservation",
+      "description": "Sharkia STEM School | Grade 11 | Semester 1 | Group 22208 (2026/2027) \u2014 144-hour postharvest strawberry preservation trial.",
+      "status": "Active",
+      "created_at": "2026-12-08T18:49:07+00:00",
+      "updated_at": "2026-12-08T18:49:07+00:00",
+      "objective": "Compare postharvest strawberry mass loss, internal/external temperature & RH, and fungal spoilage delay between Control and StrawberryGuard Prototype.",
+      "hypothesis": "Integrating passive preservation (Fe/NaCl O2 absorber, activated charcoal, gelatin/starch hydrogel) with Arduino DHT22 monitoring reduces mass loss and delays visible spoilage.",
+      "start_date": "2026-12-08",
+      "expected_end_date": "2026-12-08",
+      "food_type": "Fresh Strawberries",
+      "packaging_type": "Control: Ordinary container (120.0 g) | Prototype: 1.7 L PP5 + prepared components (660.0 g)",
+      "conditions": "Ambient 21.5-23.7 C (avg 22.63 C), 66.8-71.2% RH (avg 69.07% RH); Prototype avg 22.63 C, 90.11% RH; Arduino Nano + DHT22 (9600 baud).",
+      "temp_target_c": null,
+      "hum_target_pct": null,
+      "interval_hours": 24.0,
+      "notes": "Recorded via Arduino Nano + DHT22 & Digital Scale (Group 22208).",
+      "protocol_notes": "7 checkpoints: 0, 24, 48, 72, 96, 120, 144 hours. Initial strawberry mass = 100.0 g in both groups.",
+      "experiment_type": "Real Experiment",
+      "data_status": "Actual",
+      "control_initial_fruit_g": 100.0,
+      "control_packaging_mass_g": 120.0,
+      "prototype_initial_fruit_g": 100.0,
+      "prototype_packaging_mass_g": 660.0
+    },
+    "data_status": "Actual",
+    "design": {
+      "control_initial_fruit_g": 100.0,
+      "control_packaging_mass_g": 120.0,
+      "control_initial_total_g": 220.0,
+      "prototype_initial_fruit_g": 100.0,
+      "prototype_packaging_mass_g": 660.0,
+      "prototype_initial_total_g": 760.0
+    },
+    "timepoints": [
+      {
+        "id": "etp_434d4db2d297",
+        "experiment_id": "exp_c78f24a9b0ef",
+        "experiment_name": "StrawberryGuard \u2014 Integrated Smart Packaging System for Postharvest Strawberry Preservation",
+        "data_status": "Actual",
+        "data_source": "Arduino Nano + DHT22 & Scale",
+        "created_at": "2026-12-08T18:49:07+00:00",
+        "elapsed_hours": 0.0,
+        "external_temp_c": 22.4,
+        "internal_temp_c": 22.4,
+        "temp_diff_c": 0.0,
+        "external_rh_pct": 68.3,
+        "internal_rh_pct": 68.3,
+        "rh_diff_pct": 0.0,
+        "control_fruit_mass_g": 100.0,
+        "control_total_mass_g": 220.0,
+        "control_mass_loss_g": 0.0,
+        "control_mass_loss_pct": 0.0,
+        "control_retention_pct": 100.0,
+        "prototype_fruit_mass_g": 100.0,
+        "prototype_total_mass_g": 760.0,
+        "prototype_mass_loss_g": 0.0,
+        "prototype_mass_loss_pct": 0.0,
+        "prototype_retention_pct": 100.0,
+        "diff_mass_loss_g": 0.0,
+        "diff_mass_loss_pct_pts": 0.0,
+        "diff_retention_pct": 0.0,
+        "relative_reduction_pct": null,
+        "notes": "PVI: Reddish-pink | Control: Fresh, firm, bright red | Prototype: Fresh, firm, bright red"
+      },
+      {
+        "id": "etp_6c4b8c3d474e",
+        "experiment_id": "exp_c78f24a9b0ef",
+        "experiment_name": "StrawberryGuard \u2014 Integrated Smart Packaging System for Postharvest Strawberry Preservation",
+        "data_status": "Actual",
+        "data_source": "Arduino Nano + DHT22 & Scale",
+        "created_at": "2026-12-08T18:49:07+00:00",
+        "elapsed_hours": 24.0,
+        "external_temp_c": 23.1,
+        "internal_temp_c": 22.9,
+        "temp_diff_c": -0.2,
+        "external_rh_pct": 70.6,
+        "internal_rh_pct": 88.0,
+        "rh_diff_pct": 17.4,
+        "control_fruit_mass_g": 98.9,
+        "control_total_mass_g": 218.9,
+        "control_mass_loss_g": 1.1,
+        "control_mass_loss_pct": 1.1,
+        "control_retention_pct": 98.9,
+        "prototype_fruit_mass_g": 99.4,
+        "prototype_total_mass_g": 759.4,
+        "prototype_mass_loss_g": 0.6,
+        "prototype_mass_loss_pct": 0.6,
+        "prototype_retention_pct": 99.4,
+        "diff_mass_loss_g": 0.5,
+        "diff_mass_loss_pct_pts": 0.5,
+        "diff_retention_pct": 0.5,
+        "relative_reduction_pct": 45.45,
+        "notes": "PVI: Dark pink | Control: Slight surface dullness | Prototype: Fresh, firm, no visible mold"
+      },
+      {
+        "id": "etp_0da4aa3187ca",
+        "experiment_id": "exp_c78f24a9b0ef",
+        "experiment_name": "StrawberryGuard \u2014 Integrated Smart Packaging System for Postharvest Strawberry Preservation",
+        "data_status": "Actual",
+        "data_source": "Arduino Nano + DHT22 & Scale",
+        "created_at": "2026-12-08T18:49:07+00:00",
+        "elapsed_hours": 48.0,
+        "external_temp_c": 21.8,
+        "internal_temp_c": 22.0,
+        "temp_diff_c": 0.2,
+        "external_rh_pct": 67.4,
+        "internal_rh_pct": 92.0,
+        "rh_diff_pct": 24.6,
+        "control_fruit_mass_g": 97.8,
+        "control_total_mass_g": 217.8,
+        "control_mass_loss_g": 2.2,
+        "control_mass_loss_pct": 2.2,
+        "control_retention_pct": 97.8,
+        "prototype_fruit_mass_g": 98.8,
+        "prototype_total_mass_g": 758.8,
+        "prototype_mass_loss_g": 1.2,
+        "prototype_mass_loss_pct": 1.2,
+        "prototype_retention_pct": 98.8,
+        "diff_mass_loss_g": 1.0,
+        "diff_mass_loss_pct_pts": 1.0,
+        "diff_retention_pct": 1.0,
+        "relative_reduction_pct": 45.45,
+        "notes": "PVI: Pinkish-purple | Control: Visible fungal spoilage onset (48 h) | Prototype: Firm, no visible mold"
+      },
+      {
+        "id": "etp_907e699f0d5e",
+        "experiment_id": "exp_c78f24a9b0ef",
+        "experiment_name": "StrawberryGuard \u2014 Integrated Smart Packaging System for Postharvest Strawberry Preservation",
+        "data_status": "Actual",
+        "data_source": "Arduino Nano + DHT22 & Scale",
+        "created_at": "2026-12-08T18:49:07+00:00",
+        "elapsed_hours": 72.0,
+        "external_temp_c": 23.7,
+        "internal_temp_c": 23.4,
+        "temp_diff_c": -0.3,
+        "external_rh_pct": 71.2,
+        "internal_rh_pct": 94.0,
+        "rh_diff_pct": 22.8,
+        "control_fruit_mass_g": 96.8,
+        "control_total_mass_g": 216.8,
+        "control_mass_loss_g": 3.2,
+        "control_mass_loss_pct": 3.2,
+        "control_retention_pct": 96.8,
+        "prototype_fruit_mass_g": 98.1,
+        "prototype_total_mass_g": 758.1,
+        "prototype_mass_loss_g": 1.9,
+        "prototype_mass_loss_pct": 1.9,
+        "prototype_retention_pct": 98.1,
+        "diff_mass_loss_g": 1.3,
+        "diff_mass_loss_pct_pts": 1.3,
+        "diff_retention_pct": 1.3,
+        "relative_reduction_pct": 40.63,
+        "notes": "PVI: Purple | Control: Expanding mold & softening | Prototype: Good appearance, no visible mold"
+      },
+      {
+        "id": "etp_72f131b9a6be",
+        "experiment_id": "exp_c78f24a9b0ef",
+        "experiment_name": "StrawberryGuard \u2014 Integrated Smart Packaging System for Postharvest Strawberry Preservation",
+        "data_status": "Actual",
+        "data_source": "Arduino Nano + DHT22 & Scale",
+        "created_at": "2026-12-08T18:49:07+00:00",
+        "elapsed_hours": 96.0,
+        "external_temp_c": 22.6,
+        "internal_temp_c": 22.8,
+        "temp_diff_c": 0.2,
+        "external_rh_pct": 69.1,
+        "internal_rh_pct": 96.0,
+        "rh_diff_pct": 26.9,
+        "control_fruit_mass_g": 95.7,
+        "control_total_mass_g": 215.7,
+        "control_mass_loss_g": 4.3,
+        "control_mass_loss_pct": 4.3,
+        "control_retention_pct": 95.7,
+        "prototype_fruit_mass_g": 97.5,
+        "prototype_total_mass_g": 757.5,
+        "prototype_mass_loss_g": 2.5,
+        "prototype_mass_loss_pct": 2.5,
+        "prototype_retention_pct": 97.5,
+        "diff_mass_loss_g": 1.8,
+        "diff_mass_loss_pct_pts": 1.8,
+        "diff_retention_pct": 1.8,
+        "relative_reduction_pct": 41.86,
+        "notes": "PVI: Bluish-purple | Control: Severe fungal growth | Prototype: Minor softening, no visible mold"
+      },
+      {
+        "id": "etp_94d77888c658",
+        "experiment_id": "exp_c78f24a9b0ef",
+        "experiment_name": "StrawberryGuard \u2014 Integrated Smart Packaging System for Postharvest Strawberry Preservation",
+        "data_status": "Actual",
+        "data_source": "Arduino Nano + DHT22 & Scale",
+        "created_at": "2026-12-08T18:49:07+00:00",
+        "elapsed_hours": 120.0,
+        "external_temp_c": 21.5,
+        "internal_temp_c": 21.8,
+        "temp_diff_c": 0.3,
+        "external_rh_pct": 66.8,
+        "internal_rh_pct": 95.5,
+        "rh_diff_pct": 28.7,
+        "control_fruit_mass_g": 94.6,
+        "control_total_mass_g": 214.6,
+        "control_mass_loss_g": 5.4,
+        "control_mass_loss_pct": 5.4,
+        "control_retention_pct": 94.6,
+        "prototype_fruit_mass_g": 96.9,
+        "prototype_total_mass_g": 756.9,
+        "prototype_mass_loss_g": 3.1,
+        "prototype_mass_loss_pct": 3.1,
+        "prototype_retention_pct": 96.9,
+        "diff_mass_loss_g": 2.3,
+        "diff_mass_loss_pct_pts": 2.3,
+        "diff_retention_pct": 2.3,
+        "relative_reduction_pct": 42.59,
+        "notes": "PVI: Blue-green | Control: Advanced spoilage | Prototype: First visible mold observed (72 h / +150% delay)"
+      },
+      {
+        "id": "etp_de9eb23100d9",
+        "experiment_id": "exp_c78f24a9b0ef",
+        "experiment_name": "StrawberryGuard \u2014 Integrated Smart Packaging System for Postharvest Strawberry Preservation",
+        "data_status": "Actual",
+        "data_source": "Arduino Nano + DHT22 & Scale",
+        "created_at": "2026-12-08T18:49:07+00:00",
+        "elapsed_hours": 144.0,
+        "external_temp_c": 23.3,
+        "internal_temp_c": 23.1,
+        "temp_diff_c": -0.2,
+        "external_rh_pct": 70.1,
+        "internal_rh_pct": 97.0,
+        "rh_diff_pct": 26.9,
+        "control_fruit_mass_g": 93.5,
+        "control_total_mass_g": 213.5,
+        "control_mass_loss_g": 6.5,
+        "control_mass_loss_pct": 6.5,
+        "control_retention_pct": 93.5,
+        "prototype_fruit_mass_g": 96.2,
+        "prototype_total_mass_g": 756.2,
+        "prototype_mass_loss_g": 3.8,
+        "prototype_mass_loss_pct": 3.8,
+        "prototype_retention_pct": 96.2,
+        "diff_mass_loss_g": 2.7,
+        "diff_mass_loss_pct_pts": 2.7,
+        "diff_retention_pct": 2.7,
+        "relative_reduction_pct": 41.54,
+        "notes": "PVI: Greenish | Control: End of trial (ML = 6.50%, MR = 93.50%) | Prototype: End of trial (ML = 3.80%, MR = 96.20%)"
+      }
+    ],
+    "env_summary": {
+      "internal_temp_c": {
+        "n": 7,
+        "avg": 22.63,
+        "min": 21.8,
+        "max": 23.4
+      },
+      "external_temp_c": {
+        "n": 7,
+        "avg": 22.63,
+        "min": 21.5,
+        "max": 23.7
+      },
+      "internal_rh_pct": {
+        "n": 7,
+        "avg": 90.11,
+        "min": 68.3,
+        "max": 97.0
+      },
+      "external_rh_pct": {
+        "n": 7,
+        "avg": 69.07,
+        "min": 66.8,
+        "max": 71.2
+      },
+      "mean_temp_diff_c": 0.0,
+      "mean_rh_diff_pct": 21.04
+    },
+    "final_summary": {
+      "elapsed_hours": 144.0,
+      "control_loss_g": 6.5,
+      "control_loss_pct": 6.5,
+      "control_retention_pct": 93.5,
+      "prototype_loss_g": 3.8,
+      "prototype_loss_pct": 3.8,
+      "prototype_retention_pct": 96.2,
+      "diff_mass_loss_g": 2.7,
+      "diff_mass_loss_pct_pts": 2.7,
+      "diff_retention_pct": 2.7,
+      "relative_reduction_pct": 41.54
+    },
+    "charts": {
+      "mass": [
+        {
+          "label": "Control Strawberry Mass",
+          "group": "Control",
+          "points": [
+            {
+              "x": 0.0,
+              "y": 100.0
+            },
+            {
+              "x": 24.0,
+              "y": 98.9
+            },
+            {
+              "x": 48.0,
+              "y": 97.8
+            },
+            {
+              "x": 72.0,
+              "y": 96.8
+            },
+            {
+              "x": 96.0,
+              "y": 95.7
+            },
+            {
+              "x": 120.0,
+              "y": 94.6
+            },
+            {
+              "x": 144.0,
+              "y": 93.5
+            }
+          ]
+        },
+        {
+          "label": "StrawberryGuard Prototype",
+          "group": "Prototype",
+          "points": [
+            {
+              "x": 0.0,
+              "y": 100.0
+            },
+            {
+              "x": 24.0,
+              "y": 99.4
+            },
+            {
+              "x": 48.0,
+              "y": 98.8
+            },
+            {
+              "x": 72.0,
+              "y": 98.1
+            },
+            {
+              "x": 96.0,
+              "y": 97.5
+            },
+            {
+              "x": 120.0,
+              "y": 96.9
+            },
+            {
+              "x": 144.0,
+              "y": 96.2
+            }
+          ]
+        }
+      ],
+      "mass_loss_g": [
+        {
+          "label": "Control Mass Loss (g)",
+          "group": "Control",
+          "points": [
+            {
+              "x": 0.0,
+              "y": 0.0
+            },
+            {
+              "x": 24.0,
+              "y": 1.1
+            },
+            {
+              "x": 48.0,
+              "y": 2.2
+            },
+            {
+              "x": 72.0,
+              "y": 3.2
+            },
+            {
+              "x": 96.0,
+              "y": 4.3
+            },
+            {
+              "x": 120.0,
+              "y": 5.4
+            },
+            {
+              "x": 144.0,
+              "y": 6.5
+            }
+          ]
+        },
+        {
+          "label": "StrawberryGuard Mass Loss (g)",
+          "group": "Prototype",
+          "points": [
+            {
+              "x": 0.0,
+              "y": 0.0
+            },
+            {
+              "x": 24.0,
+              "y": 0.6
+            },
+            {
+              "x": 48.0,
+              "y": 1.2
+            },
+            {
+              "x": 72.0,
+              "y": 1.9
+            },
+            {
+              "x": 96.0,
+              "y": 2.5
+            },
+            {
+              "x": 120.0,
+              "y": 3.1
+            },
+            {
+              "x": 144.0,
+              "y": 3.8
+            }
+          ]
+        }
+      ],
+      "mass_loss_pct": [
+        {
+          "label": "Control Mass Loss (%)",
+          "group": "Control",
+          "points": [
+            {
+              "x": 0.0,
+              "y": 0.0
+            },
+            {
+              "x": 24.0,
+              "y": 1.1
+            },
+            {
+              "x": 48.0,
+              "y": 2.2
+            },
+            {
+              "x": 72.0,
+              "y": 3.2
+            },
+            {
+              "x": 96.0,
+              "y": 4.3
+            },
+            {
+              "x": 120.0,
+              "y": 5.4
+            },
+            {
+              "x": 144.0,
+              "y": 6.5
+            }
+          ]
+        },
+        {
+          "label": "StrawberryGuard Mass Loss (%)",
+          "group": "Prototype",
+          "points": [
+            {
+              "x": 0.0,
+              "y": 0.0
+            },
+            {
+              "x": 24.0,
+              "y": 0.6
+            },
+            {
+              "x": 48.0,
+              "y": 1.2
+            },
+            {
+              "x": 72.0,
+              "y": 1.9
+            },
+            {
+              "x": 96.0,
+              "y": 2.5
+            },
+            {
+              "x": 120.0,
+              "y": 3.1
+            },
+            {
+              "x": 144.0,
+              "y": 3.8
+            }
+          ]
+        }
+      ],
+      "temperature": [
+        {
+          "label": "External Temp (\u00b0C)",
+          "group": "Control",
+          "points": [
+            {
+              "x": 0.0,
+              "y": 22.4
+            },
+            {
+              "x": 24.0,
+              "y": 23.1
+            },
+            {
+              "x": 48.0,
+              "y": 21.8
+            },
+            {
+              "x": 72.0,
+              "y": 23.7
+            },
+            {
+              "x": 96.0,
+              "y": 22.6
+            },
+            {
+              "x": 120.0,
+              "y": 21.5
+            },
+            {
+              "x": 144.0,
+              "y": 23.3
+            }
+          ]
+        },
+        {
+          "label": "Internal Temp (\u00b0C)",
+          "group": "Prototype",
+          "points": [
+            {
+              "x": 0.0,
+              "y": 22.4
+            },
+            {
+              "x": 24.0,
+              "y": 22.9
+            },
+            {
+              "x": 48.0,
+              "y": 22.0
+            },
+            {
+              "x": 72.0,
+              "y": 23.4
+            },
+            {
+              "x": 96.0,
+              "y": 22.8
+            },
+            {
+              "x": 120.0,
+              "y": 21.8
+            },
+            {
+              "x": 144.0,
+              "y": 23.1
+            }
+          ]
+        }
+      ],
+      "humidity": [
+        {
+          "label": "External RH (%)",
+          "group": "Control",
+          "points": [
+            {
+              "x": 0.0,
+              "y": 68.3
+            },
+            {
+              "x": 24.0,
+              "y": 70.6
+            },
+            {
+              "x": 48.0,
+              "y": 67.4
+            },
+            {
+              "x": 72.0,
+              "y": 71.2
+            },
+            {
+              "x": 96.0,
+              "y": 69.1
+            },
+            {
+              "x": 120.0,
+              "y": 66.8
+            },
+            {
+              "x": 144.0,
+              "y": 70.1
+            }
+          ]
+        },
+        {
+          "label": "Internal RH (%)",
+          "group": "Prototype",
+          "points": [
+            {
+              "x": 0.0,
+              "y": 68.3
+            },
+            {
+              "x": 24.0,
+              "y": 88.0
+            },
+            {
+              "x": 48.0,
+              "y": 92.0
+            },
+            {
+              "x": 72.0,
+              "y": 94.0
+            },
+            {
+              "x": 96.0,
+              "y": 96.0
+            },
+            {
+              "x": 120.0,
+              "y": 95.5
+            },
+            {
+              "x": 144.0,
+              "y": 97.0
+            }
+          ]
+        }
+      ],
+      "retention": [
+        {
+          "label": "Control Retention (%)",
+          "group": "Control",
+          "points": [
+            {
+              "x": 0.0,
+              "y": 100.0
+            },
+            {
+              "x": 24.0,
+              "y": 98.9
+            },
+            {
+              "x": 48.0,
+              "y": 97.8
+            },
+            {
+              "x": 72.0,
+              "y": 96.8
+            },
+            {
+              "x": 96.0,
+              "y": 95.7
+            },
+            {
+              "x": 120.0,
+              "y": 94.6
+            },
+            {
+              "x": 144.0,
+              "y": 93.5
+            }
+          ]
+        },
+        {
+          "label": "StrawberryGuard Retention (%)",
+          "group": "Prototype",
+          "points": [
+            {
+              "x": 0.0,
+              "y": 100.0
+            },
+            {
+              "x": 24.0,
+              "y": 99.4
+            },
+            {
+              "x": 48.0,
+              "y": 98.8
+            },
+            {
+              "x": 72.0,
+              "y": 98.1
+            },
+            {
+              "x": 96.0,
+              "y": 97.5
+            },
+            {
+              "x": 120.0,
+              "y": 96.9
+            },
+            {
+              "x": 144.0,
+              "y": 96.2
+            }
+          ]
+        }
+      ]
+    },
+    "spoilage_comparison": {
+      "control_hours": 48.0,
+      "prototype_hours": 120.0,
+      "delay_hours": 72.0
+    }
+  }
+}

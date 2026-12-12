@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>StrawberryGuard — Smart Packaging Research Platform</title>
+  <link rel="stylesheet" href="./css/styles.css?v=20261213">
+  <!-- Apply saved theme before first paint to prevent flash -->
+  <script>
+    (function(){
+      var m=localStorage.getItem('sg_theme')||'system';
+      var d=m==='dark'||(m==='system'&&window.matchMedia('(prefers-color-scheme:dark)').matches);
+      document.documentElement.dataset.theme=d?'dark':'light';
+    })();
+  </script>
+</head>
+<body>
+  <aside class="sidebar" id="sidebar" aria-label="Primary Navigation">
+    <div class="brand">
+      <div class="brand-icon">SG</div>
+      <div>
+        <h1>Strawberry<span>Guard</span></h1>
+        <small>Smart Packaging Research Platform</small>
+      </div>
+    </div>
+    <nav class="nav-links" id="nav-links"></nav>
+    <div class="sidebar-foot">
+      <div>Local-first SQLite &bull; Offline ready</div>
+      <div style="margin-top:4px;opacity:0.8">Change, Equilibrium, and Cycles</div>
+    </div>
+  </aside>
+
+  <div class="shell">
+    <header class="topbar">
+      <div class="topbar-left">
+        <button class="menu-btn" id="menu-btn" type="button" aria-label="Toggle menu">&#9776;</button>
+        <div class="breadcrumbs" id="breadcrumbs"></div>
+      </div>
+      <div class="topbar-right">
+        <select id="global-exp" class="exp-picker" aria-label="Active experiment filter"></select>
+        <span id="overdue-pill" class="status-pill overdue" style="display:none">
+          <span class="status-dot"></span><span id="overdue-text"></span>
+        </span>
+        <span id="arduino-pill" class="status-pill">
+          <span class="status-dot"></span><span id="arduino-text">Arduino: Disconnected</span>
+        </span>
+        <button id="theme-btn" class="ghost sm" type="button" aria-label="Toggle color theme">⬡ System</button>
+      </div>
+    </header>
+
+    <main id="view" tabindex="-1"></main>
+  </div>
+
+  <div class="toast-wrap" id="toast-wrap" aria-live="polite"></div>
+  <div class="modal-backdrop" id="modal-backdrop" role="dialog" aria-modal="true">
+    <div class="modal-card" id="modal-card"></div>
+  </div>
+
+  <script type="module" src="./js/app.js?v=20261213"></script></script>
+</body>
+</html>
